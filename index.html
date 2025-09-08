@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARDI OKSANDI | Entrepreneur in Fashion & F&B</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 50%, #d7ccc8 100%);
+        }
+        .text-brown {
+            color: #6d4c41;
+        }
+        .bg-brown {
+            background-color: #6d4c41;
+        }
+        .border-brown {
+            border-color: #6d4c41;
+        }
+        .hover\:bg-brown:hover {
+            background-color: #6d4c41;
+        }
+        .hover\:text-brown:hover {
+            color: #6d4c41;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-brown">ARDI OKSANDI</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-brown transition duration-300">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-brown transition duration-300">About</a>
+                    <a href="#business" class="text-gray-700 hover:text-brown transition duration-300">Business</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-brown transition duration-300">Portfolio</a>
+                    <a href="#contact" class="text-gray-700 hover:text-brown transition duration-300">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-700">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+            <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-brown">Home</a>
+            <a href="#about" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-brown">About</a>
+            <a href="#business" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-brown">Business</a>
+            <a href="#portfolio" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-brown">Portfolio</a>
+            <a href="#contact" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-brown">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-brown">
+                        ARDI OKSANDI
+                    </h1>
+                    <h2 class="text-2xl md:text-3xl font-semibold mb-6 text-gray-700">
+                        Entrepreneur in Fashion & F&B
+                    </h2>
+                    <p class="text-lg mb-8 text-gray-700">
+                        Building brands that inspire and delight customers through innovative fashion concepts and exceptional culinary experiences.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="px-6 py-3 bg-brown text-white rounded-md hover:bg-opacity-90 transition duration-300">
+                            Get In Touch
+                        </a>
+                        <a href="#portfolio" class="px-6 py-3 border-2 border-brown text-brown rounded-md hover:bg-brown hover:text-white transition duration-300">
+                            View Work
+                        </a>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="flex justify-center">
+                    <div class="relative">
+                        <div class="w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-8 border-white shadow-xl">
+                            <img src="http://static.photos/people/640x360/101" alt="Ardi Oksandi" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-5 -right-5 bg-white p-4 rounded-lg shadow-lg">
+                            <div class="flex items-center">
+                                <div class="bg-brown p-2 rounded-full mr-3">
+                                    <i data-feather="award" class="text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-brown">5+ Years</p>
+                                    <p class="text-sm text-gray-600">Experience</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-brown mb-4" data-aos="fade-up">About Me</h2>
+                <div class="w-20 h-1 bg-brown mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto text-gray-600" data-aos="fade-up" data-aos-delay="100">
+                    Passionate entrepreneur with a vision for creating memorable brand experiences
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">My Journey</h3>
+                    <p class="text-gray-600 mb-6">
+                        I began my entrepreneurial journey at a young age, driven by a passion for creativity and business. Starting with small ventures, I gradually built my expertise in both the fashion and food & beverage industries.
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        My approach combines innovative design with practical business strategies, creating brands that resonate with modern consumers while maintaining strong financial foundations.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-gray-100 px-4 py-2 rounded-full">
+                            <span class="text-brown font-medium">Fashion Design</span>
+                        </div>
+                        <div class="bg-gray-100 px-4 py-2 rounded-full">
+                            <span class="text-brown font-medium">Brand Strategy</span>
+                        </div>
+                        <div class="bg-gray-100 px-4 py-2 rounded-full">
+                            <span class="text-brown font-medium">Culinary Arts</span>
+                        </div>
+                        <div class="bg-gray-100 px-4 py-2 rounded-full">
+                            <span class="text-brown font-medium">Business Development</span>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-sm">
+                        <h4 class="text-xl font-semibold text-brown mb-6">Personal Philosophy</h4>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-brown p-2 rounded-full mr-4 mt-1">
+                                    <i data-feather="star" class="text-white"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800">Quality Over Quantity</h5>
+                                    <p class="text-gray-600">I believe in creating fewer but more meaningful products that truly enhance people's lives.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-brown p-2 rounded-full mr-4 mt-1">
+                                    <i data-feather="users" class="text-white"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800">Customer-Centric Approach</h5>
+                                    <p class="text-gray-600">Every business decision starts with understanding and serving customer needs.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-brown p-2 rounded-full mr-4 mt-1">
+                                    <i data-feather="refresh-cw" class="text-white"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-medium text-gray-800">Continuous Innovation</h5>
+                                    <p class="text-gray-600">Staying ahead requires constant learning and adaptation to changing market trends.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Section -->
+    <section id="business" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-brown mb-4" data-aos="fade-up">My Business Ventures</h2>
+                <div class="w-20 h-1 bg-brown mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto text-gray-600" data-aos="fade-up" data-aos-delay="100">
+                    Building successful brands across fashion and food & beverage industries
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition duration-300" data-aos="fade-up">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/fashion/1024x576/201" alt="Fashion Business" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-brown p-2 rounded-full mr-3">
+                                <i data-feather="shopping-bag" class="text-white"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Fashion Brands</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            I've established several fashion labels that combine contemporary design with traditional craftsmanship. Each brand has its unique identity catering to different market segments.
+                        </p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-brown mr-2"></i>
+                                <span>Contemporary streetwear collections</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-brown mr-2"></i>
+                                <span>Sustainable fashion initiatives</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-brown mr-2"></i>
+                                <span>Luxury accessories line</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/food/1024x576/301" alt="F&B Business" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-brown p-2 rounded-full mr-3">
+                                <i data-feather="coffee" class="text-white"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Food & Beverage</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            My F&B ventures range from casual dining concepts to premium culinary experiences, all focused on quality ingredients and memorable dining experiences.
+                        </p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-brown mr-2"></i>
+                                <span>Artisanal coffee shops</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-brown mr-2"></i>
+                                <span>Modern fusion restaurants</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i data-feather="check" class="text-brown mr-2"></i>
+                                <span>Healthy fast-casual concepts</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-brown mb-4" data-aos="fade-up">Portfolio</h2>
+                <div class="w-20 h-1 bg-brown mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto text-gray-600" data-aos="fade-up" data-aos-delay="100">
+                    A showcase of my successful projects and collaborations
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden rounded-lg shadow-md" data-aos="fade-up">
+                    <img src="http://static.photos/fashion/640x360/401" alt="Fashion Project 1" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-white text-xl font-bold mb-2">Urban Threads</h3>
+                            <p class="text-gray-200">Contemporary streetwear line</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/food/640x360/501" alt="F&B Project 1" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-white text-xl font-bold mb-2">Brew & Bites</h3>
+                            <p class="text-gray-200">Artisanal coffee and bakery</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/fashion/640x360/601" alt="Fashion Project 2" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-white text-xl font-bold mb-2">Silk & Oak</h3>
+                            <p class="text-gray-200">Luxury accessories collection</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-md" data-aos="fade-up">
+                    <img src="http://static.photos/food/640x360/701" alt="F&B Project 2" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-white text-xl font-bold mb-2">Spice Route</h3>
+                            <p class="text-gray-200">Modern fusion restaurant</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/fashion/640x360/801" alt="Fashion Project 3" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-white text-xl font-bold mb-2">EcoThread</h3>
+                            <p class="text-gray-200">Sustainable fashion initiative</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/food/640x360/901" alt="F&B Project 3" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <div class="text-center p-4">
+                            <h3 class="text-white text-xl font-bold mb-2">Green Bowl</h3>
+                            <p class="text-gray-200">Healthy fast-casual concept</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12" data-aos="fade-up">
+                <a href="#" class="px-6 py-3 border-2 border-brown text-brown rounded-md hover:bg-brown hover:text-white transition duration-300 inline-flex items-center">
+                    View All Projects
+                    <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-brown mb-4" data-aos="fade-up">Get In Touch</h2>
+                <div class="w-20 h-1 bg-brown mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto text-gray-600" data-aos="fade-up" data-aos-delay="100">
+                    Interested in collaboration or learning more about my ventures? Reach out to me.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-brown p-3 rounded-full mr-4">
+                                <i data-feather="mail" class="text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Email</h4>
+                                <p class="text-gray-600">ardi@oksandi.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-brown p-3 rounded-full mr-4">
+                                <i data-feather="phone" class="text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Phone</h4>
+                                <p class="text-gray-600">+62 812 3456 7890</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-brown p-3 rounded-full mr-4">
+                                <i data-feather="map-pin" class="text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Location</h4>
+                                <p class="text-gray-600">Jakarta, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-10">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4">Follow Me</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-gray-200 p-3 rounded-full hover:bg-brown hover:text-white transition duration-300">
+                                <i data-feather="instagram" class="text-gray-700 hover:text-white"></i>
+                            </a>
+                            <a href="#" class="bg-gray-200 p-3 rounded-full hover:bg-brown hover:text-white transition duration-300">
+                                <i data-feather="linkedin" class="text-gray-700 hover:text-white"></i>
+                            </a>
+                            <a href="#" class="bg-gray-200 p-3 rounded-full hover:bg-brown hover:text-white transition duration-300">
+                                <i data-feather="twitter" class="text-gray-700 hover:text-white"></i>
+                            </a>
+                            <a href="#" class="bg-gray-200 p-3 rounded-full hover:bg-brown hover:text-white transition duration-300">
+                                <i data-feather="facebook" class="text-gray-700 hover:text-white"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <form class="bg-white p-8 rounded-lg shadow-md">
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-brown focus:border-transparent">
+                        </div>
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-brown focus:border-transparent">
+                        </div>
+                        <div class="mb-6">
+                            <label for="subject" class="block text-gray-700 font-medium mb-2">Subject</label>
+                            <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-brown focus:border-transparent">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-brown focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-brown text-white py-3 rounded-md hover:bg-opacity-90 transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-brown mb-4">ARDI OKSANDI</h3>
+                    <p class="text-gray-400">
+                        Entrepreneur building innovative brands in fashion and food & beverage industries.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-brown transition duration-300">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-brown transition duration-300">About</a></li>
+                        <li><a href="#business" class="text-gray-400 hover:text-brown transition duration-300">Business</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-brown transition duration-300">Portfolio</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-brown transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">
+                        Subscribe to receive updates on new ventures and projects.
+                    </p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-md w-full focus:outline-none text-gray-800">
+                        <button class="bg-brown px-4 py-2 rounded-r-md hover:bg-opacity-90 transition duration-300">
+                            <i data-feather="send"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 ARDI OKSANDI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Initialize AOS animation library
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
